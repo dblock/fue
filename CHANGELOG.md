@@ -3,6 +3,8 @@
 * [#61](https://github.com/dblock/fue/pull/61): Point to [fue-rs](https://github.com/dblock/fue-rs), the Rust port of fue - [@dblock](https://github.com/dblock).
 * [#62](https://github.com/dblock/fue/pull/62): Upgraded the release-only commonmarker development dependency to 3.0 - [@dblock](https://github.com/dblock).
 * [#64](https://github.com/dblock/fue/pull/64): Update danger-pr-comment to 0.4.0 - [@dblock](https://github.com/dblock).
+* [#63](https://github.com/dblock/fue/pull/63): Pin GitHub Actions to commit SHAs, and have Dependabot update ruby-gem-release and its release workflow in one pull request - [@dblock](https://github.com/dblock).
+* [#63](https://github.com/dblock/fue/pull/63): Upgrade ruby-gem-release to 0.12.0 - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 0.6.1 (2026/11/24)
