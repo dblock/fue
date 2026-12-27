@@ -2,5 +2,5 @@
 
 danger.import_dangerfile(gem: 'danger-pr-comment')
 
-changelog.check!
+changelog.check!(unreleased_heading: nil)
 toc.check!
