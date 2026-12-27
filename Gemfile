@@ -27,7 +27,7 @@ end
 if Gem::Version.new(RUBY_VERSION) >= Gem::Version.new('3.3')
   group :release do
     gem 'commonmarker', '~> 3.0', require: false
-    gem 'ruby-gem-release', '~> 0.9.0', require: false
+    gem 'ruby-gem-release', '0.12.0', require: false
   end
 end
 
